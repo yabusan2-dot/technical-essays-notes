@@ -13,6 +13,7 @@
 8. **なぜコマンドプロンプトで動くのに PowerShell で落ちるのか？** (`./high_difficulty_setting.md`) - CMD と PowerShell の差異について　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/high_difficulty_setting.md
 9. **情報の熱的死とAIとの協創**(`./information_entropy_and_ai.md`) - 「情報の熱的死」に陥らないために
 https://github.com/yabusan2-dot/technical-essays-notes/blob/main/information_entropy_and_ai.md
+10. **ルールの枠を超える思考**(`./jump_in_logic.md`) - 既存の常識やルールの枠組みを突破しよう　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/jump_in_logic.md
 
 ## 📥 補足データ・検証用Excelシート
 * [シューティングゲームを題材にしたコード分析方法の解説シート (.xlsx)](./supplementary-materials/shooting_game.xlsx)
