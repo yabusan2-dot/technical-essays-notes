@@ -14,6 +14,7 @@
 9. **情報の熱的死とAIとの協創**(`./information_entropy_and_ai.md`) - 「情報の熱的死」に陥らないために
 https://github.com/yabusan2-dot/technical-essays-notes/blob/main/information_entropy_and_ai.md
 10. **ルールの枠を超える思考**(`./jump_in_logic.md`) - 既存の常識やルールの枠組みを突破しよう　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/jump_in_logic.md
+11. **Web Audio APIとTypeScriptで挑むADSR実装**(`./key_ADSR_concepts.md`) - 論理を実証することの意義　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/key_ADSR_concepts.md
 
 ## 📥 補足データ・検証用Excelシート
 * [シューティングゲームを題材にしたコード分析方法の解説シート (.xlsx)](./supplementary-materials/shooting_game.xlsx)
