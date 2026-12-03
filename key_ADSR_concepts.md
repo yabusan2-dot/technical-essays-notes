@@ -1,4 +1,4 @@
-# Web Audio APIとTypeScriptで挑むADSR実装：理論モデル・タイムライン制御・自作波形モニターによる実測検証
+# Web Audio APIとTypeScriptで挑むADSR実装：理論から検証まで
 
 ## 第1章：はじめに 〜「耳」だけでなく「目（計測器）」で確かめる開発〜
 
