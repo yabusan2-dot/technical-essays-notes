@@ -15,6 +15,9 @@
 https://github.com/yabusan2-dot/technical-essays-notes/blob/main/information_entropy_and_ai.md
 10. **ルールの枠を超える思考**(`./jump_in_logic.md`) - 既存の常識やルールの枠組みを突破しよう　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/jump_in_logic.md
 11. **Web Audio APIとTypeScriptで挑むADSR実装**(`./key_ADSR_concepts.md`) - 論理を実証することの意義　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/key_ADSR_concepts.md
+12. **ためこむ世界から削ぎ落とす世界へ**(`./let-go-of-your-attachment`) - なぜ人は「大きな荷物」を引きずるのか　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/let-go-of-your-attachment.md
+13. **LLMに作曲させた実証記録**(`./music-generation-problem.md`) - 実証で見えた問題点　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/music-generation-problem.md
+14. **精度を改善するアーキテクチャ設計**(`./next_steps_music-generation.md`) - 効率的なLLMの利用について　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/next_steps_music-generation.md
 
 ## 📥 補足データ・検証用Excelシート
 * [シューティングゲームを題材にしたコード分析方法の解説シート (.xlsx)](./supplementary-materials/shooting_game.xlsx)
