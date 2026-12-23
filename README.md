@@ -20,6 +20,11 @@ https://github.com/yabusan2-dot/technical-essays-notes/blob/main/information_ent
 14. **精度を改善するアーキテクチャ設計**(`./next_steps_music-generation.md`) - 効率的なLLMの利用について　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/next_steps_music-generation.md
 15. **なぜAIは「間違った前提」に囚われて抜け出せないのか？**(`./obsess_over_things.md`) - AIセカンドオピニオン戦略　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/obsess_over_things.md
 16. **プロキシ環境下における通信確立**(`./proxy-bypass-architecture.md`) - ネットワーク制約に関する実践記録　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/proxy-bypass-architecture.md
+17. **AIの仕組みと数学的まとめ**(`./questions-about-how-AI-works.md`) - AIの仕組みについて　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/questions-about-how-AI-works.md
+18. **AI生成コードのデバッグ思考法**(`./refactoring_ai_code.md`) - リファクタリングの重要性　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/refactoring_ai_code.md
+19. **AI開発でのシルバールール**(`./silver_rule_of_ai_control.md`) - AIと既存技術の統合について　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/silver_rule_of_ai_control.md
+20. **音楽・効果音をブラウザだけで作る**(`./tips_for_using_music-tools.md`) - 音楽・効果音の作成ガイド　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/tips_for_using_music-tools.md
+21. **作った音源をゲームに組み込む**(`./using_sounds_in_game.md`) - ゲームに組み込む実践ガイド　https://github.com/yabusan2-dot/technical-essays-notes/blob/main/using_sounds_in_game.md
 
 ## 📥 補足データ・検証用Excelシート
 * [シューティングゲームを題材にしたコード分析方法の解説シート (.xlsx)](./supplementary-materials/shooting_game.xlsx)
